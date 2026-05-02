@@ -12,7 +12,8 @@ class FakultasController extends Controller
      */
     public function index()
     {
-        //
+        $fakultas = Fakultas::all();
+        return view('fakultas.list-fakultas', compact('fakultas'));
     }
 
     /**
@@ -20,7 +21,7 @@ class FakultasController extends Controller
      */
     public function create()
     {
-        //
+        return view('fakultas.add-fakultas');
     }
 
     /**
@@ -44,7 +45,7 @@ class FakultasController extends Controller
      */
     public function edit(Fakultas $fakultas)
     {
-        //
+        return view('fakultas.edit-fakultas');
     }
 
     /**
